@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Neon Character Profile</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link rel="shortcut icon" href="cyberpunklogo.avif" type="image/x-icon">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Orbitron:wght@400;700;900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="gamemakingstyle.css" />
+  </head>
+  <body>
+    <header class="hero" role="banner">
+      <div class="hero-inner">
+        <figure class="avatar" aria-label="Character portrait">
+          <img
+            src="main cyberpunk char.jpg"
+            alt="Portrait of the character: Nova-01"
+          />
+        </figure>
+        <div class="title">
+          <h1>NEON-01</h1>
+          <div class="role">
+            <span class="dot" aria-hidden="true"></span> Cybernetic Infiltrator
+          </div>
+          <p style="margin: 6px 0 0; color: var(--muted); max-width: 60ch">
+            Prototype operative enhanced with quantum reflex modules and neural
+            firewall. Specializes in silent access, target acquisition, and data
+            extraction across contested zones.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn" onclick="window.print()">Print Profile</button>
+
+          <button
+            class="btn btn--accent"
+            onclick="document.getElementById('bio').scrollIntoView({behavior:'smooth'})"
+          >
+            Bio
+          </button>
+          <button
+            class="btn btn--accent"
+            onclick="document.getElementById('Stats').scrollIntoView({behavior:'smooth'})"
+          >
+            Stats
+          </button>
+          <button
+            class="btn btn--accent"
+            onclick="document.getElementById('inventory').scrollIntoView({behavior:'smooth'})"
+          >
+            Inventory
+          </button>
+          <button
+            class="btn btn--accent"
+            onclick="document.getElementById('allies').scrollIntoView({behavior:'smooth'})"
+          >
+            Allies
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container" role="main">
+      <!-- Left Column -->
+      <section class="card bio" aria-labelledby="bio-title" id="bio">
+        <div class="card-header">
+          <h2 id="bio-title" class="card-title">Bio</h2>
+          <small style="color: var(--muted)">ID: XR-77 • Status: Active</small>
+        </div>
+        <div class="card-body">
+          <p>
+            <strong>Origin:</strong> Orbital Foundry Complex, L4. Raised by
+            engineers, trained by ghosts in the machine.
+          </p>
+          <p>
+            <strong>Specialization:</strong> Stealth ingress, electromagnetic
+            subterfuge, rapid systems override.
+          </p>
+          <p>
+            <strong>Quirk:</strong> Collects obsolete circuit keys as good luck
+            charms.
+          </p>
+          <div class="traits">
+            <div class="chip">🧠 Smart Link v3</div>
+            <div class="chip">🕶️ Active Camo</div>
+            <div class="chip">⚡ Reflex Core</div>
+            <div class="chip">🛡️ Neural Firewall</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Column -->
+      <section class="stack" aria-label="Stats and Inventory" id="Stats">
+        <section class="card" aria-labelledby="stats-title">
+          <div class="card-header">
+            <h2 id="stats-title" class="card-title">Stats</h2>
+            <small style="color: var(--muted)">Systems Check • v1.2</small>
+          </div>
+          <div class="card-body">
+            <div class="stats-grid">
+              <div class="stat" style="--value: 92%">
+                <h3>Power</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">92</span>
+              </div>
+              <div class="stat" style="--value: 86%">
+                <h3>Speed</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">86</span>
+              </div>
+              <div class="stat" style="--value: 74%">
+                <h3>Shield</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">74</span>
+              </div>
+              <div class="stat" style="--value: 63%">
+                <h3>Stealth</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">63</span>
+              </div>
+              <div class="stat" style="--value: 88%">
+                <h3>Focus</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">88</span>
+              </div>
+              <div class="stat" style="--value: 69%">
+                <h3>Hacking</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">69</span>
+              </div>
+              <div class="stat" style="--value: 54%">
+                <h3>Luck</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">54</span>
+              </div>
+              <div class="stat" style="--value: 95%">
+                <h3>Stamina</h3>
+                <div class="meter"><div class="fill"></div></div>
+                <span class="value">95</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="inventory" class="card" aria-labelledby="inventory-title">
+          <div class="card-header">
+            <h2 id="inventory-title" class="card-title">Inventory</h2>
+            <small style="color: var(--muted)">Equipped • Tier S</small>
+          </div>
+          <div class="card-body">
+            <div class="inventory-grid">
+              <article class="item">
+                <h4>Phase Blade</h4>
+                <p>Vibrational edge, phase-shift burst for armored targets.</p>
+              </article>
+              <article class="item">
+                <h4>Ghost Weave</h4>
+                <p>Adaptive cloak threads; reduces thermal signature.</p>
+              </article>
+              <article class="item">
+                <h4>Vector Spikes</h4>
+                <p>Micro-drones for silent surveillance and relay hops.</p>
+              </article>
+              <article class="item">
+                <h4>Flux Battery</h4>
+                <p>Rapid discharge cell to boost reflex core for 30s.</p>
+              </article>
+              <article class="item">
+                <h4>Signal Jammer</h4>
+                <p>Area denial, scrambles low-band transmissions.</p>
+              </article>
+              <article class="item">
+                <h4>Med Gel</h4>
+                <p>Nanite-packed coagulant for field triage.</p>
+              </article>
+            </div>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <!-- Allies -->
+    <section class="card" aria-labelledby="allies-title" id="allies">
+      <div class="card-header">
+        <h2 id="allies-title" class="card-title">Allies</h2>
+      </div>
+      <div class="card-body">
+        <div class="allies">
+          <div class="ally">
+            <img src="Allies1.jpg" alt="Ally: Vortex" /><span
+              class="ally-name"
+              >Vortex</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally2.jpg" alt="Ally: Cipher" /><span
+              class="ally-name"
+              >Cipher</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally3.png.jpg" alt="Ally: Shade" /><span
+              class="ally-name"
+              >Shade</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally4.jpg" alt="Ally: Phoenix" /><span
+              class="ally-name"
+              >Phoenix</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally5.webp" alt="Ally: Specter" /><span
+              class="ally-name"
+              >Specter</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally6.webp" alt="Ally: ZeroByte" /><span
+              class="ally-name"
+              >ZeroByte</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally7.avif" alt="Ally: Nyx" /><span
+              class="ally-name"
+              >Nyx</span
+            >
+          </div>
+          <div class="ally">
+            <img src="ally8" alt="Ally: Pulse" /><span
+              class="ally-name"
+              >Pulse</span
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <p>© 2025 XR Labs • For coursework use only</p>
+
+      <nav class="footer-social" aria-label="Social Media">
+        <ul>
+          <li>
+            <a
+              href="https://x.com/rockstargames"
+              target="_blank"
+              aria-label="Twitter"
+            >
+              <i class="fab fa-x-twitter"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://instagram.com/rockstargames"
+              target="_blank"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://youtube.com/rockstargames"
+              target="_blank"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://facebook.com/rockstargames"
+              target="_blank"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://twitch.tv/rockstargames"
+              target="_blank"
+              aria-label="Twitch"
+            >
+              <i class="fab fa-twitch"></i>
+            </a>
+          </li>
+          <li>
+            <a
+              href="https://discord.gg/rockstargames"
+              target="_blank"
+              aria-label="Discord"
+            >
+              <i class="fab fa-discord"></i>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
